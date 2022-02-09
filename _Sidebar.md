@@ -1,7 +1,8 @@
 ## Concept
-* [Ideas & Concept](https://github.com/sasjakoning/blok-tech-2022/wiki/concept)
+* [Concept & Target Audience](https://github.com/sasjakoning/blok-tech-2022/wiki/concept)
 * [Job Stories](https://github.com/sasjakoning/blok-tech-2022/wiki/story)
 * [Requirements](https://github.com/sasjakoning/blok-tech-2022/wiki/requirements)
+* [Benchmark Creation](https://github.com/sasjakoning/blok-tech-2022/wiki/benchmark)
 * [Interface](https://github.com/sasjakoning/blok-tech-2022/wiki/interface)
 * [Design & Styling](https://github.com/sasjakoning/blok-tech-2022/wiki/design)
 
