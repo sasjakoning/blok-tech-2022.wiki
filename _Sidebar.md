@@ -1,4 +1,5 @@
 ## Concept
+* [Brainstorming](https://github.com/sasjakoning/blok-tech-2022/wiki/brainstorming)
 * [Concept & Target Audience](https://github.com/sasjakoning/blok-tech-2022/wiki/concept)
 * [Job Stories](https://github.com/sasjakoning/blok-tech-2022/wiki/story)
 * [Requirements](https://github.com/sasjakoning/blok-tech-2022/wiki/requirements)
