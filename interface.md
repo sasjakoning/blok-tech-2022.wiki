@@ -1,4 +1,4 @@
-# Interface
+# :star: Interface
 
 Below are designs for my user interface based on my flowchart. To start off I'm focusing on one element of the flowchart.
 

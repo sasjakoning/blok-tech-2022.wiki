@@ -1,4 +1,4 @@
-# Benchmark Creation
+# :star: Benchmark Creation
 
 ### Chispa
 Dating app for Latinos. Uses question type minigames to break the ice. uses questions like “Does your go-to dinner still include rice and beans?”

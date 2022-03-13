@@ -1,4 +1,4 @@
-# Job Story
+# :star: Job Story
 
 - When I open the app, I want to be able to make an account so I can save my preferences.
 

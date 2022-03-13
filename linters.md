@@ -1,1 +1,1 @@
-# Linters
+# :star: Linters

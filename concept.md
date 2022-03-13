@@ -1,4 +1,4 @@
-# Concept
+# :star: Concept
 
 If you’ve ever used a matching app you may have found out that it’s pretty hard to start conversations. What if you had a good reason to communicate?
 
@@ -8,14 +8,14 @@ The goal of this concept is to motivate people to be active and have fun togethe
 
 The app will be mainly mobile based with the option to switch to desktop.
 
-# Target Audience
+# :star: Target Audience
 
 The target audience are young adults that have an interest in rpg type games. This group is often already familiar with mobile phones and games which makes the app easier to use.
 
 Popular rpg games amongst this group:
-Fallout
-Legend of Zelda
-Skyrim
-Assasins Creed
+- Fallout
+- Legend of Zelda
+- Skyrim
+- Assasins Creed
 
 Board games like “Dungeons and Dragons” and  “Warhammer” have seen a recent rise in popularity as well.
