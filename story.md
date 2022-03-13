@@ -6,6 +6,8 @@
 
 - When I open the app, I want to see people that have similar interests to mine so I can have a greater chance of finding a match.
 
+- When I open the app, I want to be able to like and dislike users so I can match with people
+
 - When I create an account, I want to be able to customize my character so I can have a character that suits me.
 
 - When I battle monsters, I want to be rewarded with points for my work so I can make progress and stay entertained.

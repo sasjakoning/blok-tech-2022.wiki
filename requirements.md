@@ -2,14 +2,16 @@
 
 ## Chosen Job story:
 
-- When I open the app, I want to see people that have similar interests to mine so I can have a greater chance of finding a match.
+- When I open the app, I want to be able to like and dislike users so I can match with people.
 
 ## Requirements:
 
-- Layout of different potentional matches based on previously registered interests.
-- Option to filter results
-- Extra details about potentional match when user presses card
-- log-in page (optional)
-- profile page (optional)
-- set preferences page (optional)
-- match chat (optional)
+- A list of users to swipe through
+- The ability to like users
+- The ability to dislike users
+- The ability to match with liked users
+- Log-in page (optional)
+- Profile page (optional)
+- Set preferences page (optional)
+- Match overview (optional)
+- Match chat (optional)
