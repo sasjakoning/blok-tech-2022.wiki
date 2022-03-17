@@ -4,7 +4,7 @@
 
 - When I open the app, I want to be able to like and dislike users so I can match with people.
 
-## :white_check_mark:Requirements:
+## :white_check_mark: Requirements:
 
 - A list of users to swipe through
 - The ability to like users
@@ -16,7 +16,7 @@
 - Set preferences page (optional)
 - Match chat (optional)
 
-## :memo:MOSCOW
+## :memo: MOSCOW
 
 By using [MOSCOW](https://en.wikipedia.org/wiki/MoSCoW_method), I can categorize the requirements by their priority level.
 

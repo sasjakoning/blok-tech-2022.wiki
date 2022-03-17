@@ -5,7 +5,7 @@
 * [Requirements](https://github.com/sasjakoning/blok-tech-2022/wiki/requirements)
 * [Benchmark Creation](https://github.com/sasjakoning/blok-tech-2022/wiki/benchmark)
 * [Flowchart](https://github.com/sasjakoning/blok-tech-2022/wiki/flowchart)
-* [Interface](https://github.com/sasjakoning/blok-tech-2022/wiki/interface)
+* [Design](https://github.com/sasjakoning/blok-tech-2022/wiki/design)
 
 ## Configuration
 * [Design Patterns](https://github.com/sasjakoning/blok-tech-2022/wiki/designpatterns)
