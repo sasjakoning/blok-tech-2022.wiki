@@ -52,12 +52,14 @@ Due to it's widespread support and large amount of plugins and extensions, I cho
 
 In VSCode I use several extensions which help me improve my workflow.
 
-| Name | Description |
-| ---- | ----------- |
-| Code Spell Checker | Check code and markdown for spelling errors. Underlines these and offers fixes. |
-| CommentLikeSanne | Handy extention which adds a shortcut to add code comments like Sanne 't Hooft does. |
-| Live Server | Puts your code on a localhost and refreshes everytime you save your code. |
-| Prettier | Formatter to clean up your code |
-| Auto rename tag | Automatically renames closing tag when opening tag is edited. |
+| Name               | Description                                                                          |
+| ------------------ | ------------------------------------------------------------------------------------ |
+| Code Spell Checker | Check code and markdown for spelling errors. Underlines these and offers fixes.      |
+| CommentLikeSanne   | Handy extention which adds a shortcut to add code comments like Sanne 't Hooft does. |
+| Live Server        | Puts your code on a localhost and refreshes everytime you save your code.            |
+| Prettier           | Formatter to clean up your code                                                      |
+| Auto rename tag    | Automatically renames closing tag when opening tag is edited.                        |
+| Markdown Table     | Makes creation of markdown tables easy.                                              |
+
 
 I also have linters installed which will explained in detail [here](https://github.com/sasjakoning/blok-tech-2022/wiki/linters)
