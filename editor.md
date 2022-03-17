@@ -47,3 +47,17 @@ Atom does have a handy feature in beta which could be extremely helpful when wor
 ## Conclusion
 
 Due to it's widespread support and large amount of plugins and extensions, I chose ***Visual Studio Code*** as my main code editor. VSCode is open source and frequently updated. It offers handy extensions which work well with Microsoft Edge Canary(my main browser) and nearly everyone I know works with VSCode which can be useful when troubleshooting.
+
+### Visual Studio extensions
+
+In VSCode I use several extensions which help me improve my workflow.
+
+| Name | Description |
+| ---- | ----------- |
+| Code Spell Checker | Check code and markdown for spelling errors. Underlines these and offers fixes. |
+| CommentLikeSanne | Handy extention which adds a shortcut to add code comments like Sanne 't Hooft does. |
+| Live Server | Puts your code on a localhost and refreshes everytime you save your code. |
+| Prettier | Formatter to clean up your code |
+| Auto rename tag | Automatically renames closing tag when opening tag is edited. |
+
+I also have linters installed which will explained in detail [here](https://github.com/sasjakoning/blok-tech-2022/wiki/linters)

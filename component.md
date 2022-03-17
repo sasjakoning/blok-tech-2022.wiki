@@ -173,7 +173,7 @@ Code snippet:
     </picture>
 ```
 
-### navigation
+### Navigation
 
 While this element is not progressively Enhanced using javascript, it is fully useable with just css. The navigation element uses a css checkbox trick that enables opening and closing the menu when checking and unchecking the checkbox.
 Instead of changing the menu icon using Javascript, I changed the background image in CSS when the checkbox is checked.
