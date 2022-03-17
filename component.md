@@ -2,7 +2,7 @@
 
 Battle Matcher has several HTML (Handlebars) pages and partials which are controlled by a CSS and Javascript file.
 
-## HTML
+## :pencil2: HTML
 
 The main element of Battle Matcher is the cards you swipe. To get a better idea of it's HTML structure I created a breakdown of the design that I could use to start coding.
 
@@ -66,7 +66,7 @@ breakdown translated to code:
     {{/each}}
 ```
 
-## CSS
+## :blue_book: CSS
 
 The entire Battle Matcher feature makes use of a single vanilla CSS file. 
 
@@ -109,7 +109,7 @@ For sizing I stuck mostly to percentages and em's with a few pixel units for sha
 
 To position my elements I used [Flexbox](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox) with the occasional use of `position: absolute` to position icons over elements (ex: in the cards).
 
-## Javascript
+## :muscle: Javascript
 
 the client-side uses a single Javascript file to control the feature. 
 The Javascript is written using the ES6 syntax and camelCase. 

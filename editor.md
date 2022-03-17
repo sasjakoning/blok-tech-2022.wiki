@@ -44,7 +44,7 @@ Atom does have a handy feature in beta which could be extremely helpful when wor
 
 ![Atom logo](images/atom5509.jpg)
 
-## Conclusion
+## :memo: Conclusion
 
 Due to it's widespread support and large amount of plugins and extensions, I chose ***Visual Studio Code*** as my main code editor. VSCode is open source and frequently updated. It offers handy extensions which work well with Microsoft Edge Canary(my main browser) and nearly everyone I know works with VSCode which can be useful when troubleshooting.
 

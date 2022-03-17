@@ -4,7 +4,7 @@ To keep better track of my work and make backups, I'm using Git and Github.
 
 With Git I can commit my changes and push them to Github using the command line.
 
-## Messages
+## :love_letter: Messages
 
 When I commit my changes, I try to specify what I changed, added or removed.
 
@@ -13,7 +13,7 @@ When I commit my changes, I try to specify what I changed, added or removed.
 - **removed**: message
 
 
-## Branches
+## :deciduous_tree: Branches
 
 Whenever I start working on a new part of my feature, for example, connecting the database, I create a new branch on Github.
 

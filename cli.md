@@ -1,4 +1,4 @@
-![COmmand line](images/command-line.png)
+![Command line](images/command-line.png)
 
 To push and pull code from and to Github I make use of the [Git Bash](https://gitforwindows.org/) command line.
 

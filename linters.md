@@ -1,6 +1,6 @@
 ![linters](images//linters.png)
 
-## :dash:Linters
+## :dash: Linters
 
 Linters are tools you can use to clean and debug your code. They look at your script and find issues and errors and you may have overlooked. Below are a few linters I researched.
 
@@ -14,7 +14,7 @@ Since I'm only looking for a linter to check my code, my requirements for linter
 
 I decided to go with **ESLint** since my fellow students use this linter as well which could be useful incase there are issues. **JSHint** Would be a good alternative since it's very easy to use.
 
-## :speech_balloon:Formatters
+## :speech_balloon: Formatters
 
 Formatters make sure your code is easy to read and nice to look at by adding proper indenting and spacing.
 

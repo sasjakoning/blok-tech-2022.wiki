@@ -2,14 +2,14 @@
 
 This project has a couple of coding standards.
 
-## HTML
+## :pencil2: HTML
 
 - If possible, avoid using `<div>`. Try using more semantic alternatives like `<section>` or `<article>`.
 - File sizes should be as small as possible. Use svg for icons and webp or jpg for images. For accessibility, use the `<picture>` tag and offer multiple file types.
 - Use comments to explain code where needed.
 - Regularly run formatters to make code as readable as possible.
 
-## CSS
+## :blue_book: CSS
 
 **Example code**
 ```css
@@ -97,7 +97,7 @@ This project has a couple of coding standards.
 
 It is also important to group classes together. For example, everything about navigation should be put together with a clear comment.
 
-## Javascript
+## :muscle: Javascript
 
 - Use ES6 syntax;
     - Arrow functions
