@@ -1,4 +1,4 @@
-# :milky_way: Coding Standards
+# :sparkles: Coding Standards
 
 This project has a couple of coding standards.
 

@@ -1,4 +1,4 @@
-# :milky_way: Templating
+# :sparkles: Templating
 
 For my app I looked at several different templating engines and compared them to find the best engine for my feature.
 

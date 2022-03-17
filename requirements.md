@@ -1,4 +1,4 @@
-# :milky_way: Requirements List
+# :sparkles: Requirements List
 
 ## Chosen Job story:
 

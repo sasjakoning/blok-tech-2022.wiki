@@ -1,1 +1,1 @@
-# :milky_way: Templating
+# :sparkles: Templating

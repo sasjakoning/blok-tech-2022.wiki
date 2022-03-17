@@ -1,4 +1,4 @@
-# :milky_way: Job Stories
+# :sparkles: Job Stories
 
 - When I open the app, I want to be able to make an account so I can save my preferences.
 

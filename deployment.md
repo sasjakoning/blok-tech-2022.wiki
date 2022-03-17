@@ -1,1 +1,1 @@
-# :milky_way: Deployment
+# :sparkles: Deployment

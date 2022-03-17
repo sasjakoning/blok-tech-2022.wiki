@@ -1,4 +1,4 @@
-# :milky_way: Text Editor
+# :sparkles: Text Editor
 
 To get a better view of which text editor to use, I did some research online.
 

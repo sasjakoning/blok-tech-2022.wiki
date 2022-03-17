@@ -1,1 +1,1 @@
-# :milky_way: Resources
+# :sparkles: Resources
