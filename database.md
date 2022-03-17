@@ -1,4 +1,4 @@
-# :sparkles: Database
+![database](images/database.png)
 
 To save elements online a database is needed. The Tech project of CMD which this feature is a part of highly suggested me to work with MongoDb due to its option to start a free database which is ideal for student projects.
 

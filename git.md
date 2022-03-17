@@ -1,4 +1,4 @@
-# :sparkles: Version Control
+![version control](images/version-control.png)
 
 To keep better track of my work and make backups, I'm using Git and Github.
 

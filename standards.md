@@ -1,4 +1,4 @@
-# :sparkles: Coding Standards
+![Coding standards](images/coding-standards.png)
 
 This project has a couple of coding standards.
 

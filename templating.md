@@ -1,4 +1,4 @@
-# :sparkles: Templating
+![templating engine](images/templating-engine.png)
 
 For my app I looked at several different templating engines and compared them to find the best engine for my feature.
 

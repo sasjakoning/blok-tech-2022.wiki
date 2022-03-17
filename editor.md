@@ -1,4 +1,4 @@
-# :sparkles: Text Editor
+![Text editor](images/text-editor.png)
 
 To get a better view of which text editor to use, I did some research online.
 

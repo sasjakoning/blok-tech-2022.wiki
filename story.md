@@ -1,4 +1,4 @@
-# :sparkles: Job Stories
+![job stories](images/job-stories.png)
 
 - When I open the app, I want to be able to make an account so I can save my preferences.
 

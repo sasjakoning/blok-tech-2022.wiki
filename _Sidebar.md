@@ -18,7 +18,6 @@
 * [Templating engine](https://github.com/sasjakoning/blok-tech-2022/wiki/templating)
 * [Database](https://github.com/sasjakoning/blok-tech-2022/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/sasjakoning/blok-tech-2022/wiki/javascript)
 * [Component](https://github.com/sasjakoning/blok-tech-2022/wiki/component)
 
 ## Meta 

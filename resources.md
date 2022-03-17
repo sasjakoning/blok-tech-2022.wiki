@@ -1,4 +1,4 @@
-# :sparkles: Resources
+![resources](images/resources.png)
 
 During this project I used several resources which helped me create a better app.
 

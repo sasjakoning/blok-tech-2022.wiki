@@ -1,4 +1,4 @@
-# :sparkles: Component
+![component](images/component.png)
 
 Battle Matcher has several HTML (Handlebars) pages and partials which are controlled by a CSS and Javascript file.
 

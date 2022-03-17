@@ -1,4 +1,4 @@
-# :sparkles: Requirements List
+![Requirements](images/requirements.png)
 
 ## Chosen Job story:
 

@@ -1,4 +1,4 @@
-# :sparkles: Design
+![design](images/design.png)
 
 based on my flowchart I created a moodboard.
 

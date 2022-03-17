@@ -1,4 +1,4 @@
-# :sparkles: Command Line
+![COmmand line](images/command-line.png)
 
 To push and pull code from and to Github I make use of the [Git Bash](https://gitforwindows.org/) command line.
 
@@ -10,4 +10,4 @@ I can also use Bash with Node and NPM.
 
 ![Screenshot of bash](images/cli.jpg)
 
-I also used the Heroku cli to deplay my app.
+I also used the Heroku cli to deploy my app.

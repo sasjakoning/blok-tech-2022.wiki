@@ -1,4 +1,4 @@
-# :sparkles: Linters
+![linters](images//linters.png)
 
 ## :dash:Linters
 

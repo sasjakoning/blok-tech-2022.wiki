@@ -1,4 +1,4 @@
-# :sparkles: Brainstorming
+![brainstorming](images/brainstorming.png)
 
 To start off this project I made several sketches and notes to get my creative juices flowing and come up with an idea.
 

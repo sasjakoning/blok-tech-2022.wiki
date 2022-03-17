@@ -1,4 +1,4 @@
-# :sparkles: Benchmark Creation
+![benchmark creation](images/benchmark-creation.png)
 
 | **Chispa** |   |
 | ---------- | - |

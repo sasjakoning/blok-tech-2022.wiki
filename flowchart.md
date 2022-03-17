@@ -1,4 +1,4 @@
-# :sparkles: Flowchart
+![Flowchart](images/flowchart.png)
 
 To get a better idea of which screens and interactions I want to create, I created a flowchart.
 
