@@ -1,1 +1,1 @@
-# Templating
+# :milky_way: Templating

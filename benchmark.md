@@ -1,4 +1,4 @@
-# :star: Benchmark Creation
+# :milky_way: Benchmark Creation
 
 | **Chispa** |   |
 | ---------- | - |

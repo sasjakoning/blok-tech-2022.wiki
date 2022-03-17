@@ -1,4 +1,4 @@
-# :star: Concept
+# :milky_way: Concept
 
 If you’ve ever used a matching app you may have found out that it’s pretty hard to start conversations. What if you had a good reason to communicate?
 

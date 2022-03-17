@@ -1,4 +1,4 @@
-# :star: Design
+# :milky_way: Design
 
 based on my flowchart I created a moodboard.
 

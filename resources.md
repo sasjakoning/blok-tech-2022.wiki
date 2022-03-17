@@ -1,1 +1,1 @@
-# :star: Resources
+# :milky_way: Resources

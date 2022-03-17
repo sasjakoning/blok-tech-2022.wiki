@@ -1,8 +1,8 @@
-# :star: Requirements List
+# :milky_way: Requirements List
 
 ## Chosen Job story:
 
-- When I open the app, I want to be able to like and dislike users so I can match with people.
+- **When I open the app, I want to be able to like and dislike users so I can match with people.**
 
 ## :white_check_mark: Requirements:
 

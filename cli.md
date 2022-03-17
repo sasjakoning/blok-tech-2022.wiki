@@ -1,4 +1,4 @@
-# :star: Command Line
+# :milky_way: Command Line
 
 To push and pull code from and to Github I make use of the [Git Bash](https://gitforwindows.org/) command line.
 

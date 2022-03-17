@@ -1,4 +1,4 @@
-# :star: Linters
+# :milky_way: Linters
 
 ## :dash:Linters
 

@@ -1,4 +1,4 @@
-# Component
+# :milky_way: Component
 
 Battle Matcher has several HTML (Handlebars) pages and partials which are controlled by a CSS and Javascript file.
 

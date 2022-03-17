@@ -1,4 +1,4 @@
-# :star: Coding Standards
+# :milky_way: Coding Standards
 
 This project has a couple of coding standards.
 

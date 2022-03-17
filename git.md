@@ -1,4 +1,4 @@
-# Version Control
+# :milky_way: Version Control
 
 To keep better track of my work and make backups, I'm using Git and Github.
 

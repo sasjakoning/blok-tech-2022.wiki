@@ -1,1 +1,1 @@
-# :star: Deployment
+# :milky_way: Deployment

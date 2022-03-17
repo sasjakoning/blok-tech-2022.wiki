@@ -1,3 +1,13 @@
-Welcome to this project's wiki.
+![battle matcher logo](images/battlematcher.png)
 
-In here I'll show you my progress during this project.
+Welcome to the wiki for Battle Matcher.
+
+In this wiki you can read about my progress and research throughout this project. 
+
+On the right you can view the different subjects and navigate to them. :arrow_right:
+
+
+Want to go to the code page?
+[Click here](https://github.com/sasjakoning/blok-tech-2022)
+
+Cheers, Sasja
