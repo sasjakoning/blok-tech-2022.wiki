@@ -173,3 +173,84 @@ Code snippet:
     </picture>
 ```
 
+### navigation
+
+While this element is not progressively Enhanced using javascript, it is fully useable with just css. The navigation element uses a css checkbox trick that enables opening and closing the menu when checking and unchecking the checkbox.
+Instead of changing the menu icon using Javascript, I changed the background image in CSS when the checkbox is checked.
+
+**HTML**
+```html
+    <header>
+        <label class="navBtn" for="navCheckbox">
+            <input type="checkbox" id="navCheckbox"></input>
+            {{!-- open close icon in div --}}
+            <div></div>
+            <nav class="slideIn">
+                <ul>
+                    <li>
+                        <a href="/">Start Swiping</a>
+                    </li>
+                    <li>
+                        <a href="/matches">View Matches</a>
+                    </li>
+                    <li>
+                        <a href="/reset">Reset Admin User (dev)</a>
+                    </li>
+                </ul>
+            </nav>
+        </label>
+
+        <a class="profilePic" href="#"></a>
+    </header>
+```
+
+**CSS**
+```css
+    .navBtn {
+        position: relative;
+        margin: 1em;
+
+    }
+
+    .navBtn > div {
+        position: absolute;
+        width: 2em;
+        height: 2em;
+        background-image: url(../images/menu-open.svg);
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+
+        z-index: 22;
+    }
+
+    .navBtn > input {
+        position: absolute;
+        z-index: 21;
+        transform: scale(2);
+        opacity: 0;
+    }
+
+    .navBtn > input:checked ~ div {
+        background-image: url(../images/menu-close.svg);
+    }
+
+    .navBtn > input:checked ~ nav {
+        transform: translateX(0);
+        background: var(--text-color-alt);
+    }
+
+    nav {
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        width: 50%;
+        background: var(--text);
+        padding: 1rem;
+        transform: translateX(-100%);
+        transition: .5s;
+
+        z-index: 20;
+    }
+```
