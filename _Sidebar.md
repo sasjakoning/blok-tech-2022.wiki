@@ -16,12 +16,10 @@
 * [Deployment](https://github.com/sasjakoning/blok-tech-2022/wiki/deployment)
 ## Server-side
 * [Templating engine](https://github.com/sasjakoning/blok-tech-2022/wiki/templating)
-* [Database structure](https://github.com/sasjakoning/blok-tech-2022/wiki/database)
+* [Database](https://github.com/sasjakoning/blok-tech-2022/wiki/database)
 ## Client-side
 * [JavaScript concepts](https://github.com/sasjakoning/blok-tech-2022/wiki/javascript)
 * [Component](https://github.com/sasjakoning/blok-tech-2022/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/sasjakoning/blok-tech-2022/wiki/feedback)
-* [Progress](https://github.com/sasjakoning/blok-tech-2022/wiki/progress)
 * [Resources](https://github.com/sasjakoning/blok-tech-2022/wiki/resources)
