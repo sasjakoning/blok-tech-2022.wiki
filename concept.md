@@ -8,7 +8,7 @@ The goal of this concept is to motivate people to be active and have fun togethe
 
 The app will be mainly mobile based with the option to switch to desktop.
 
-# :star: Target Audience
+![target audience](images/target-audience.png)
 
 The target audience are young adults that have an interest in rpg type games. This group is often already familiar with mobile phones and games which makes the app easier to use.
 
