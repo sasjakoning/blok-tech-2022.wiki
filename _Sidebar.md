@@ -8,7 +8,6 @@
 * [Design](https://github.com/sasjakoning/blok-tech-2022/wiki/design)
 
 ## Configuration
-* [Design Patterns](https://github.com/sasjakoning/blok-tech-2022/wiki/designpatterns)
 * [Version Control](https://github.com/sasjakoning/blok-tech-2022/wiki/git)
 * [Text Editor](https://github.com/sasjakoning/blok-tech-2022/wiki/editor)
 * [Command Line](https://github.com/sasjakoning/blok-tech-2022/wiki/cli)
