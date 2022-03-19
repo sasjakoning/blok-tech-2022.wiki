@@ -19,6 +19,7 @@
 * [Database](https://github.com/sasjakoning/blok-tech-2022/wiki/database)
 ## Client-side
 * [Component](https://github.com/sasjakoning/blok-tech-2022/wiki/component)
+* [API](https://github.com/sasjakoning/blok-tech-2022/wiki/api)
 
 ## Meta 
 * [Resources](https://github.com/sasjakoning/blok-tech-2022/wiki/resources)
